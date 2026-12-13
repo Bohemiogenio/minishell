@@ -1,0 +1,8 @@
+*.o
+*.a
+*.d
+obj/
+build/
+/minishell
+.vscode/
+.DS_Store
